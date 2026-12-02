@@ -4,15 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7f4ee">
-  <link rel="icon" type="image/png" href="favicon.png">
-  <meta name="description" content="Three real Amazon advertising decisions. What would you do with your next dollar? An independent interactive concept based on published Laurence research.">
+  <link rel="icon" type="image/png" href="favicon-v3.png">
+  <meta name="description" content="Three Amazon advertising decisions, with data and examples published by Laurence. Make the call, then see what the numbers actually mean.">
   <meta property="og:title" content="The Next-Dollar Game — Amazon Ads Decisions">
-  <meta property="og:description" content="Three decisions. Real research. One question: what is your next dollar actually worth?">
+  <meta property="og:description" content="Three decisions. Laurence research. What would you do with your next dollar?">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta name="color-scheme" content="light">
   <!-- Published GitHub Pages URL for the social preview. -->
-  <meta property="og:image" content="https://joangarros.github.io/NextDollarGame/social-preview.png">
+  <meta property="og:image" content="https://joangarros.github.io/NextDollarGame/social-preview-v3.png">
+  <meta property="og:url" content="https://joangarros.github.io/NextDollarGame/">
   <meta name="twitter:card" content="summary_large_image">
   <title>The Next-Dollar Game · A research-based Amazon Ads challenge</title>
   <style>
@@ -97,41 +98,89 @@ main,.footer{position:relative;z-index:1}
 @media(max-width:640px){.wrap{width:calc(100% - 36px)}.nav{min-height:72px}.official-logo{width:146px}.nav-note{font-size:9px;max-width:156px}.topline{padding-top:28px}.hero{padding-top:28px}.hero-body{font-size:15px}.hero-title{font-size:clamp(52px,13.8vw,69px)}.diamond-strip{top:72px;width:22px;opacity:.18!important;background-size:55px auto}.game-kicker,.card-kicker{font-size:10px}.verdict{padding:14px 13px;gap:10px}.reveal{padding:16px}.verdict-sub{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.diamond-strip{background-image:url('diamond-field-still.svg')}}
 
+
+    /* V3 — calm Laurence-inspired editorial system, without template-like metadata */
+    .masthead{position:relative;z-index:2;background:rgba(247,244,237,.94)}
+    .official-logo{width:192px;height:auto}
+    .nav{min-height:83px}
+    .topline{padding-top:52px}
+    .eyebrow,.index-mark,.card-kicker,.game-kicker,.label,.label-strip,.stat-title,.reveal-label,.why-title,.visual-head,.strip-label,.stat-small{
+      font-family:var(--sans)!important;letter-spacing:.025em!important;font-weight:650!important;
+    }
+    .eyebrow,.index-mark{font-size:13px;line-height:1.45;text-transform:none}
+    .index-mark{color:var(--muted);font-weight:500!important;text-decoration:none}
+    .index-mark:hover{text-decoration:underline;text-underline-offset:3px}
+    .game-kicker,.card-kicker,.reveal-label,.why-title{font-size:12px;letter-spacing:.015em!important}
+    .game-kicker{text-transform:none}
+    .hero{min-height:min(690px,calc(100svh - 158px));padding-top:35px;padding-bottom:60px}
+    .hero-title{font-size:clamp(54px,6.4vw,90px)}
+    .hero-body{max-width:470px}
+    .visual-head{font-size:10px}
+    .visual-mini{font-size:12px;color:#d2c9bb}
+    .visual-card{transform:rotate(-1deg)}
+    .footer{margin-top:12px}
+    .foot-note{font-size:11px;line-height:1.65;color:var(--muted)}
+    .foot-note a{text-decoration:underline;text-underline-offset:3px}
+    .credit-card{font-size:12px;line-height:1.75}
+    .diamond-strip{position:fixed;left:0;top:0;bottom:0;height:100vh;height:100dvh;
+      width:120px;pointer-events:none;z-index:0;opacity:.93;background:none!important;
+      -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 69%,transparent 100%);
+      mask-image:linear-gradient(90deg,#000 0%,#000 69%,transparent 100%);
+      overflow:visible}
+    body:has(#landing.active) .diamond-strip{opacity:.88}
+    body:has(#game.active) .diamond-strip{opacity:.20}
+    body:has(#finished.active) .diamond-strip{opacity:.47}
+    .diamond-cell{stroke:none;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-direction:alternate;will-change:fill}
+    @keyframes diamondTone0{0%{fill:#f4d9b4}25%{fill:#e9b577}50%{fill:#d78a4a}75%{fill:#ae6236}100%{fill:#f0c895}}
+    @keyframes diamondTone1{0%{fill:#d58d53}25%{fill:#efc18c}50%{fill:#f7e1c3}75%{fill:#c67842}100%{fill:#a45b36}}
+    @keyframes diamondTone2{0%{fill:#f5dbb8}25%{fill:#b66a3b}50%{fill:#eab683}75%{fill:#eed1a9}100%{fill:#dc965b}}
+    @keyframes diamondTone3{0%{fill:#a05a33}25%{fill:#d28a4f}50%{fill:#f4d2a6}75%{fill:#e6aa70}100%{fill:#efc996}}
+    @keyframes diamondTone4{0%{fill:#e1a36c}25%{fill:#f1d9b6}50%{fill:#d17841}75%{fill:#b36a3b}100%{fill:#f1c592}}
+    .diamond-shade-0{animation-name:diamondTone0}.diamond-shade-1{animation-name:diamondTone1}
+    .diamond-shade-2{animation-name:diamondTone2}.diamond-shade-3{animation-name:diamondTone3}
+    .diamond-shade-4{animation-name:diamondTone4}
+    @media(max-width:1100px){.diamond-strip{width:72px}.wrap{width:min(1130px,calc(100% - 76px))}}
+    @media(max-width:640px){.diamond-strip{width:35px;opacity:.23!important}
+      .masthead{background:rgba(247,244,237,.97)}.official-logo{width:162px}
+      .topline{padding-top:28px}.index-mark{font-size:11px;text-align:right}
+      .eyebrow{font-size:11px}.hero{min-height:auto;padding:43px 0 55px}
+      .hero-title{font-size:clamp(50px,13vw,68px)}.hero-body{font-size:16px}
+      .game-kicker,.card-kicker{font-size:11px}}
+    @media(prefers-reduced-motion:reduce){.diamond-cell{animation:none!important}}
 </style>
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div><div class="diamond-strip" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div><svg class="diamond-strip" id="diamondStrip" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"></svg>
   <header class="masthead"><div class="wrap nav">
-    <a class="brand" href="#" id="brandHome" aria-label="The Next-Dollar Game home"><img class="official-logo" src="laurence-wordmark.png" alt="Laurence" width="176" height="37"></a>
-    <div class="nav-note">An independent concept<br>Based on published Laurence research</div>
+    <a class="brand" href="#" id="brandHome" aria-label="The Next-Dollar Game home"><img class="official-logo" src="laurence-logo-v3.png" alt="Laurence" width="192" height="40"></a>
+    
   </div></header>
   <main>
     <section class="stage active" id="landing" aria-label="Welcome to the Next-Dollar Game">
       <div class="wrap">
-        <div class="topline"><div class="eyebrow"><span>01 /</span> AMAZON ADS / A SHORT CHALLENGE</div><div class="index-mark">RESEARCH BY LAURENCE · 2026</div></div>
+        <div class="topline"><div class="eyebrow">Amazon ads / A short challenge</div><a class="index-mark" href="https://www.laurence.com/docs/amazon/overview" target="_blank" rel="noopener noreferrer">Based on Laurence research ↗</a></div>
         <div class="hero"><div>
           <h1 class="hero-title">Where would you put your <em>next dollar?</em></h1>
-          <p class="hero-body">Three decisions Amazon advertisers face. Every number comes from research published by Laurence. What would you do?</p>
+          <p class="hero-body">Three decisions Amazon advertisers face, using data and examples published by Laurence. What would you do?</p>
           <button class="button" id="startButton" type="button">Play the game <span class="button-arrow" aria-hidden="true">↗</span></button>
-          <div class="microline"><span>3 decisions</span><span class="dot"></span><span>About 90 seconds</span><span class="dot"></span><span>No signup</span></div>
         </div><div class="hero-visual" aria-hidden="true">
           <div class="visual-card"><div class="visual-head"><span><span class="orange-dot"></span>WHAT THE DATA SAYS</span><span>SPONSORED PRODUCTS</span></div>
             <div class="visual-big">Better metrics.<br><strong>Better business?</strong></div>
-            <div class="visual-mini">A lower number doesn't always tell the whole story.</div>
+            <div class="visual-mini">Sponsored Products · 7-day attributed conversion rates</div>
             <div class="visual-bars">
               <div class="visual-row"><span>TOP OF SEARCH</span><div class="visual-bar"><span class="coralbar" style="width:87%"></span></div><span>25.0%</span></div>
               <div class="visual-row"><span>REST OF SEARCH</span><div class="visual-bar"><span style="width:48%"></span></div><span>13.9%</span></div>
               <div class="visual-row"><span>DETAIL PAGE</span><div class="visual-bar"><span style="width:36%"></span></div><span>10.4%</span></div>
             </div>
             <div class="visual-bottom"><span>Would you buy the cheapest click?</span><span class="arrow-circle">↗</span></div>
-          </div><div class="float-note">DO THE NUMBERS HOLD UP?</div>
+          </div>
         </div></div>
-        <div class="bottom-strip"><div class="strip-cell"><div class="strip-num">03</div><div class="strip-label">Decisions</div></div><div class="strip-cell"><div class="strip-num">2026</div><div class="strip-label">Sourced research</div></div><div class="strip-cell"><div class="strip-num">0</div><div class="strip-label">Signups required</div></div></div>
+
       </div>
     </section>
     <section class="stage" id="game" aria-label="Interactive game">
       <div class="wrap"><div class="game-shell">
-        <div class="progress-head"><span class="eyebrow" id="roundLabel">DECISION 01 OF 03</span><span class="index-mark">FROM THE LAURENCE RESEARCH</span></div>
+        <div class="progress-head"><span class="eyebrow" id="roundLabel">DECISION 01 OF 03</span><span class="index-mark">From published Laurence research</span></div>
         <div class="progress-track" role="progressbar" aria-label="Game progress" aria-valuemin="0" aria-valuemax="3" aria-valuenow="1" id="progressBar"><div class="progress-fill" id="progressFill" style="width:33.33%"></div></div>
         <div id="roundContent" aria-live="polite"></div>
         <details class="glossary" id="glossary"><summary>Need a refresher? Open the Amazon Ads glossary</summary><div class="term-grid">
@@ -140,18 +189,18 @@ main,.footer{position:relative;z-index:1}
       </div></div>
     </section>
     <section class="stage" id="finished" aria-label="Your game results"><div class="wrap"><div class="finish">
-      <div class="eyebrow"><span>04 /</span> WHAT YOU LEARNED</div><div class="finish-mark" aria-hidden="true">↗</div>
+      <div class="eyebrow">Your decision report</div><div class="finish-mark" aria-hidden="true">↗</div>
       <h2 class="finish-title">Good decisions start with <em>better questions.</em></h2>
       <p class="finish-body">Three short decisions. Three reasons to look beyond a headline metric.</p>
       <div class="scoreboard"><div><div class="score" id="finalScore">—/3</div><div class="strip-label">Decisions</div></div><div><b id="scoreTitle">Your decision instincts</b><p id="scoreText">You completed the game.</p></div></div>
-      <div class="eyebrow">THREE TAKEAWAYS</div>
+      <div class="eyebrow">Three takeaways</div>
       <div class="takeaways"><div class="takeaway"><span>01</span><div><b>Don't confuse CPC with cost per order.</b><p>Click price is only half the equation. Conversion matters, and results vary by placement.</p></div></div><div class="takeaway"><span>02</span><div><b>Don't confuse blended ACOS with incremental growth.</b><p>A change in budget allocation can improve the reported metric without proving new demand.</p></div></div><div class="takeaway"><span>03</span><div><b>Don't judge unsettled attribution data.</b><p>Recent orders arrive late. Like-for-like comparisons need a consistent reporting window.</p></div></div></div>
       <div class="finish-actions"><button class="button" type="button" id="shareButton">Copy your result <span class="button-arrow">↗</span></button><button class="button ghost" type="button" id="restartButton">Play again ↺</button><a class="button ghost" href="https://www.laurence.com/docs" target="_blank" rel="noopener noreferrer">Explore Laurence's research ↗</a></div>
       <div class="toast" id="shareStatus" aria-live="polite"></div>
-      <div class="credit-card"><b>An independent concept by Joan Garrós Renart.</b><br>Inspired by public research published by Laurence. Not an official company tool. This experience does not collect personal information, send answers to a server, or measure leads. Figures are either directly sourced, calculated from sourced inputs, or clearly labeled as illustrations. <a href="https://www.laurence.com/blog/branded-vs-non-branded-amazon-ads" target="_blank" rel="noopener noreferrer">Branded vs. non-branded research ↗</a> · <a href="https://www.laurence.com/docs/amazon/placements" target="_blank" rel="noopener noreferrer">Placements ↗</a> · <a href="https://www.laurence.com/docs/amazon/measuring-results" target="_blank" rel="noopener noreferrer">Measuring results ↗</a></div>
+      <div class="credit-card"><b>Sources and methodology.</b> Each question links to Laurence’s original research. Cost per order is calculated from published aggregate metrics; the ACOS change is a published illustrative scenario, not an observed before-and-after result. <a href="https://www.laurence.com/docs/amazon/placements" target="_blank" rel="noopener noreferrer">Placements ↗</a> · <a href="https://www.laurence.com/blog/branded-vs-non-branded-amazon-ads" target="_blank" rel="noopener noreferrer">Branded vs. non-branded ↗</a> · <a href="https://www.laurence.com/docs/amazon/measuring-results" target="_blank" rel="noopener noreferrer">Measuring results ↗</a></div>
     </div></div></section>
   </main>
-  <footer class="footer"><div class="wrap footer-grid"><div class="footer-brand">the next-dollar game<span style="color:var(--accent)">.</span></div><div class="foot-note">An independent research-based growth concept. Created by Joan Garrós Renart, December 2026. <a href="https://www.laurence.com/" target="_blank" rel="noopener noreferrer">Laurence ↗</a></div></div></footer>
+  <footer class="footer"><div class="wrap footer-grid"><div class="footer-brand">the next-dollar game<span style="color:var(--accent)">.</span></div><div class="foot-note">Created by Joan Garros · Independent educational concept using <a href="https://www.laurence.com/docs" target="_blank" rel="noopener noreferrer">Laurence’s public research ↗</a>. Not an official Laurence product.</div></div></footer>
   <script>
   (()=>{'use strict';
     const SOURCES={placements:'https://www.laurence.com/docs/amazon/placements',branded:'https://www.laurence.com/blog/branded-vs-non-branded-amazon-ads',reporting:'https://www.laurence.com/docs/amazon/measuring-results'};
@@ -180,6 +229,43 @@ main,.footer{position:relative;z-index:1}
     function start(){round=0;chosen=null;answers=[];revealed=false;$('#glossary').open=false;switchStage('game');showQuestion();}
     $('#startButton').addEventListener('click',start);$('#restartButton').addEventListener('click',start);$('#brandHome').addEventListener('click',e=>{e.preventDefault();switchStage('landing');});
     $('#shareButton').addEventListener('click',async()=>{const score=answers.filter((a,i)=>a===questions[i].correct).length;let message=`I tried The Next-Dollar Game: ${score}/3 decisions. Three questions about Amazon advertising, based on Laurence research.`;if(location.protocol==='https:'||location.protocol==='http:'){message+=' '+location.href;}else{message+=' Sources: https://www.laurence.com/docs';}try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(message)}else{const field=document.createElement('textarea');field.value=message;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.focus();field.select();if(!document.execCommand('copy'))throw new Error('Clipboard unavailable');field.remove()}$('#shareStatus').textContent='Result copied. Paste it wherever you like.';}catch(e){$('#shareStatus').textContent='Copy unavailable in this browser. You can share the page URL after publishing it.';}});
+
+    // The 5-tone diamond field always fills the viewport, including when zoom or size changes.
+    // Uses simple SVG polygons; no network requests or animation dependencies.
+    function buildDiamondField(){
+      const svg=document.getElementById('diamondStrip');
+      const mobile=window.matchMedia('(max-width: 640px)').matches;
+      const narrow=window.matchMedia('(max-width: 1100px)').matches;
+      const w=mobile?35:narrow?72:120;
+      const height=Math.ceil(window.innerHeight+34);
+      const dx=mobile?12.5:13.25;
+      const dy=mobile?18:17.5;
+      const halfX=mobile?5.0:5.25;
+      const halfY=mobile?7.8:7.9;
+      const cols=Math.ceil(w/dx)+1;
+      const rows=Math.ceil(height/dy)+1;
+      const shapes=[];
+      for(let row=0;row<rows;row++){
+        for(let col=0;col<cols;col++){
+          const x=col*dx+2.5+(row%2)*.25;
+          const y=row*dy;
+          if(x>w+halfX)continue;
+          // Gentle irregularity at the right edge, like Laurence's mosaic strip.
+          if(!mobile&&col===cols-1&&((row*7)%13)<5)continue;
+          const type=(row*11+col*7+Math.floor(row/3))%5;
+          const pace=(3.9+((row*17+col*11)%11)*.29).toFixed(2);
+          const delay=(-((row*13+col*23)%40)*.31).toFixed(2);
+          shapes.push(`<polygon class="diamond-cell diamond-shade-${type}" points="${x.toFixed(1)},${(y-halfY).toFixed(1)} ${(x+halfX).toFixed(1)},${y.toFixed(1)} ${x.toFixed(1)},${(y+halfY).toFixed(1)} ${(x-halfX).toFixed(1)},${y.toFixed(1)}" style="animation-duration:${pace}s;animation-delay:${delay}s"/>`);
+        }
+      }
+      svg.setAttribute('viewBox',`0 0 ${w} ${height}`);
+      svg.setAttribute('preserveAspectRatio','none');
+      svg.innerHTML=shapes.join('');
+    }
+    buildDiamondField();
+    let diamondsResize;
+    window.addEventListener('resize',()=>{window.clearTimeout(diamondsResize);diamondsResize=window.setTimeout(buildDiamondField,120)});
+
     // Public source integrity assertions, evaluated when the page loads.
     console.assert(Math.abs(metrics[0].cpc/metrics[0].cvr-11.16)<0.001,'Placement math');
     console.assert(Math.round(acosBefore*100)===47&&Math.round(acosAfter*100)===38,'Illustrative ACOS model');
