@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7f4ee">
   <link rel="icon" type="image/png" href="favicon-v3.png">
-  <meta name="description" content="Three Amazon advertising decisions, with data and examples published by Laurence. Make the call, then see what the numbers actually mean.">
+  <meta name="description" content="Run an Amazon brand’s advertising budget for three decisions. Choose where to spend, what to trust, and when to act. Based on Laurence’s published research.">
   <meta property="og:title" content="The Next-Dollar Game — Amazon Ads Decisions">
-  <meta property="og:description" content="Three decisions. Laurence research. What would you do with your next dollar?">
+  <meta property="og:description" content="Your Amazon ads budget. Three decisions. Would you make the right call? Based on published Laurence research.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta name="color-scheme" content="light">
@@ -15,7 +15,7 @@
   <meta property="og:image" content="https://joangarros.github.io/NextDollarGame/social-preview-v3.png">
   <meta property="og:url" content="https://joangarros.github.io/NextDollarGame/">
   <meta name="twitter:card" content="summary_large_image">
-  <title>The Next-Dollar Game · A research-based Amazon Ads challenge</title>
+  <title>The Next-Dollar Game · Would you make the right call?</title>
   <style>
     :root{--paper:#f7f4ed;--paper2:#eee9df;--white:#fffefa;--ink:#1b1b18;--ink2:#33322c;--muted:#68685d;--subtle:#98978b;--accent:#ef6247;--accent-light:#fbe9e2;--line:#dad8ce;--green:#254f3a;--shadow:0 14px 65px rgba(31,29,19,.065);--serif:Georgia,'Times New Roman',serif;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
@@ -149,6 +149,20 @@ main,.footer{position:relative;z-index:1}
     @media(prefers-reduced-motion:reduce){.diamond-cell{animation:none!important}}
 
 
+/* V4 — Content-first reading order on mobile. Desktop layout is unchanged. */
+@media (max-width: 640px) {
+  .decision-layout > .context-card {order:-1}
+  .mini-table .table-row{grid-template-columns:1.12fr .68fr 1.06fr;gap:7px}
+  .mini-table .table-row.header .table-num{font-size:9px;letter-spacing:0;line-height:1.2;overflow-wrap:normal}
+  .mini-table .table-label{font-size:12px}
+  .mini-table .table-num{font-size:13px}
+}
+@media (max-width: 350px) {
+  .mini-table .table-row{grid-template-columns:1.08fr .68fr 1.14fr;gap:5px}
+  .mini-table .table-row.header .table-num{font-size:8px}
+  .mini-table .table-label,.mini-table .table-num{font-size:11px}
+}
+
 /* V3.2 — Mobile layout repair, appended last to override legacy breakpoints. */
 @media (max-width: 640px) {
   /* Keep the design's edge pattern without sacrificing reading width. */
@@ -228,11 +242,11 @@ main,.footer{position:relative;z-index:1}
   <main>
     <section class="stage active" id="landing" aria-label="Welcome to the Next-Dollar Game">
       <div class="wrap">
-        <div class="topline"><div class="eyebrow">Amazon ads / A short challenge</div><a class="index-mark" href="https://www.laurence.com/docs/amazon/overview" target="_blank" rel="noopener noreferrer">Based on Laurence research ↗︎</a></div>
+        <div class="topline"><div class="eyebrow">Amazon advertising / The decision challenge</div><a class="index-mark" href="https://www.laurence.com/docs/amazon/overview" target="_blank" rel="noopener noreferrer">Based on Laurence research ↗︎</a></div>
         <div class="hero"><div>
-          <h1 class="hero-title">Where would you put your <em>next dollar?</em></h1>
-          <p class="hero-body">Three decisions Amazon advertisers face, using data and examples published by Laurence. What would you do?</p>
-          <button class="button" id="startButton" type="button">Play the game <span class="button-arrow" aria-hidden="true">↗︎</span></button>
+          <h1 class="hero-title">Would you make the <em>right call?</em></h1>
+          <p class="hero-body">You manage the Amazon ads budget for a growing brand. Three decisions land on your desk: where to spend, what to trust, and when to act. Make the call, then see what the research reveals.</p>
+          <button class="button" id="startButton" type="button">Take the challenge <span class="button-arrow" aria-hidden="true">↗︎</span></button>
         </div><div class="hero-visual" aria-hidden="true">
           <div class="visual-card"><div class="visual-head"><span><span class="orange-dot"></span>WHAT THE DATA SAYS</span><span>SPONSORED PRODUCTS</span></div>
             <div class="visual-big">Better metrics.<br><strong>Better business?</strong></div>
@@ -242,7 +256,7 @@ main,.footer{position:relative;z-index:1}
               <div class="visual-row"><span>REST OF SEARCH</span><div class="visual-bar"><span style="width:48%"></span></div><span>13.9%</span></div>
               <div class="visual-row"><span>DETAIL PAGE</span><div class="visual-bar"><span style="width:36%"></span></div><span>10.4%</span></div>
             </div>
-            <div class="visual-bottom"><span>Would you buy the cheapest click?</span><span class="arrow-circle">↗︎</span></div>
+            <div class="visual-bottom"><span>Is the cheapest click really the best deal?</span><span class="arrow-circle">↗︎</span></div>
           </div>
         </div></div>
 
@@ -250,7 +264,7 @@ main,.footer{position:relative;z-index:1}
     </section>
     <section class="stage" id="game" aria-label="Interactive game">
       <div class="wrap"><div class="game-shell">
-        <div class="progress-head"><span class="eyebrow" id="roundLabel">DECISION 01 OF 03</span><span class="index-mark">From published Laurence research</span></div>
+        <div class="progress-head"><span class="eyebrow" id="roundLabel">DECISION 01 OF 03</span><span class="index-mark">You manage the budget</span></div>
         <div class="progress-track" role="progressbar" aria-label="Game progress" aria-valuemin="0" aria-valuemax="3" aria-valuenow="1" id="progressBar"><div class="progress-fill" id="progressFill" style="width:33.33%"></div></div>
         <div id="roundContent" aria-live="polite"></div>
         <details class="glossary" id="glossary"><summary>Need a refresher? Open the Amazon Ads glossary</summary><div class="term-grid">
@@ -260,12 +274,12 @@ main,.footer{position:relative;z-index:1}
     </section>
     <section class="stage" id="finished" aria-label="Your game results"><div class="wrap"><div class="finish">
       <div class="eyebrow">Your decision report</div><div class="finish-mark" aria-hidden="true">↗︎</div>
-      <h2 class="finish-title">Good decisions start with <em>better questions.</em></h2>
-      <p class="finish-body">Three short decisions. Three reasons to look beyond a headline metric.</p>
+      <h2 class="finish-title">The obvious choice isn’t always <em>the right one.</em></h2>
+      <p class="finish-body">You navigated three common Amazon advertising decisions: what a click is worth, what an efficiency metric proves, and when sales data is ready to judge.</p>
       <div class="scoreboard"><div><div class="score" id="finalScore">—/3</div><div class="strip-label">Decisions</div></div><div><b id="scoreTitle">Your decision instincts</b><p id="scoreText">You completed the game.</p></div></div>
       <div class="eyebrow">Three takeaways</div>
-      <div class="takeaways"><div class="takeaway"><span>01</span><div><b>Don't confuse CPC with cost per order.</b><p>Click price is only half the equation. Conversion matters, and results vary by placement.</p></div></div><div class="takeaway"><span>02</span><div><b>Don't confuse blended ACOS with incremental growth.</b><p>A change in budget allocation can improve the reported metric without proving new demand.</p></div></div><div class="takeaway"><span>03</span><div><b>Don't judge unsettled attribution data.</b><p>Recent orders arrive late. Like-for-like comparisons need a consistent reporting window.</p></div></div></div>
-      <div class="finish-actions"><button class="button" type="button" id="shareButton">Copy your result <span class="button-arrow">↗︎</span></button><button class="button ghost" type="button" id="restartButton">Play again ↺</button><a class="button ghost" href="https://www.laurence.com/docs" target="_blank" rel="noopener noreferrer">Explore Laurence's research ↗︎</a></div>
+      <div class="takeaways"><div class="takeaway"><span>01</span><div><b>Look beyond the cost of a click.</b><p>A higher click price can mean a lower cost per order. You still need margins and customer value to judge profit.</p></div></div><div class="takeaway"><span>02</span><div><b>A better ACOS is not proof of growth.</b><p>Separate branded and non-branded ads before treating a blended efficiency gain as new demand.</p></div></div><div class="takeaway"><span>03</span><div><b>Wait for the full picture.</b><p>Sales can be attributed days after a click. Compare equally mature reporting windows before acting.</p></div></div></div>
+      <div class="finish-actions"><button class="button" type="button" id="shareButton">Copy your result <span class="button-arrow">↗︎</span></button><button class="button ghost" type="button" id="restartButton">Play again ↺</button><a class="button ghost" href="https://www.laurence.com/methodology" target="_blank" rel="noopener noreferrer">Explore Laurence's approach ↗︎</a></div>
       <div class="toast" id="shareStatus" aria-live="polite"></div>
       <div class="credit-card"><b>Sources and methodology.</b> Each question links to Laurence’s original research. Cost per order is calculated from published aggregate metrics; the ACOS change is a published illustrative scenario, not an observed before-and-after result. <a href="https://www.laurence.com/docs/amazon/placements" target="_blank" rel="noopener noreferrer">Placements ↗︎</a> · <a href="https://www.laurence.com/blog/branded-vs-non-branded-amazon-ads" target="_blank" rel="noopener noreferrer">Branded vs. non-branded ↗︎</a> · <a href="https://www.laurence.com/docs/amazon/measuring-results" target="_blank" rel="noopener noreferrer">Measuring results ↗︎</a></div>
     </div></div></section>
@@ -281,13 +295,58 @@ main,.footer{position:relative;z-index:1}
     const $=(selector)=>document.querySelector(selector),escaped=(s)=>String(s).replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[c]));
     const source=(href,caption='Read the primary source')=>`<div class="source-break"><a class="source-link" href="${href}" target="_blank" rel="noopener noreferrer">↗︎ ${caption} · Laurence</a></div>`;
     const questions=[
-      {kicker:'01 / PRICE VS. VALUE',title:'Would you buy the <em>cheapest click?</em>',sub:'A brand is deciding where to focus its Amazon Sponsored Products spend. Here is the average price paid per click across three placements. Based on cost alone, can you identify which placement delivers the cheapest attributed order?',context:()=>`<div class="card-kicker">PUBLISHED MEASUREMENT / SEP 2026</div><h3 class="context-heading">The price of one click</h3><div class="mini-table"><div class="table-row header"><div class="table-label">PLACEMENT</div><div class="table-num">CPC</div><div class="table-num">CVR</div></div>${metrics.map(m=>`<div class="table-row"><div class="table-label">${m.label}</div><div class="table-num">$${m.cpc.toFixed(2)}</div><div class="table-num">? ?</div></div>`).join('')}</div><div class="label-strip"><b>CPC</b> = cost per click. <b>CVR</b> = purchases per click. The missing figure is deliberate.<br><br>Dataset: US Sponsored Products, non-branded keyword rows, 90 days, pulled September 2026.</div>`,choices:[['tos','Top of Search — $2.79 per click'],['ros','Rest of Search — $2.54 per click'],['dp','Detail Page — $2.51 per click'],['missing','Not enough information — I need conversion rates']],correct:'missing',reveal:()=>({label:'MEASURED DATA · CALCULATED RESULT',title:'Cheapest click. Highest cost per order.',text:'Detail Page cost just $2.51 per click, but relatively few clicks converted. Dividing cost per click (CPC) by conversion rate (CVR) gives the cost per ad-attributed order. Top of Search came out cheapest on this measure. <b>Important:</b> this compares historical groups of clicks, not identical shoppers or keywords.',data:metrics.map(m=>({label:m.label,value:'$'+(m.cpc/m.cvr).toFixed(2),sub:'per ad-attributed order'})),source:SOURCES.placements,formula:'Cost per attributed order = CPC ÷ CVR. Derived from published CPC and CVR; not a profit metric.'})},
-      {kicker:'02 / THE DASHBOARD TRAP',title:'ACOS went down. <em>Did growth go up?</em>',sub:'Your performance dashboard looks better: blended advertising cost of sales (ACOS) appears to fall from 47% to 38%. What can you safely conclude about incremental business growth?',context:()=>`<div class="card-kicker">FROM LUCAS’S RESEARCH / SEP 2026</div><h3 class="context-heading">Reported blended ACOS</h3><div class="comparison"><div><div class="big-number before">47%</div><div class="stat-small">BEFORE</div></div><div class="arrow" aria-hidden="true">→</div><div><div class="big-number after">38%</div><div class="stat-small">AFTER</div></div></div><div class="understat">Lower ACOS means less ad spend per dollar of ad-attributed sales — not necessarily more incremental sales.</div><div class="label-strip">This is a worked example from Lucas’s article — not the result of a real before-and-after test.</div>`,choices:[['better','Yes — the ads must have become more effective'],['growth','Yes — incremental sales must have risen'],['mix','Not necessarily — the budget mix may have changed']],correct:'mix',reveal:()=>({label:'LUCAS’S PUBLISHED ILLUSTRATION',title:'A better-looking number. No proof of more growth.',text:`Lucas’s example increases the share of spending on branded searches from <b>25.6% to 40%</b>. Branded ACOS stays <b>21.7%</b> and non-branded ACOS stays <b>77.2%</b>. The model produces a blended ACOS of ${(acosBefore*100).toFixed(1)}% → ${(acosAfter*100).toFixed(1)}% (shown as 47% → 38%). <b>This does not measure or establish a change in incremental sales.</b>`,data:[{label:'Branded budget BEFORE',value:'25.6%',sub:'Published starting share'},{label:'Branded budget AFTER',value:'40%',sub:'Illustrative new share'},{label:'Blended ACOS',value:'≈38%',sub:'Modelled, not observed'}],source:SOURCES.branded,formula:'Blended ACOS = 1 ÷ (branded spend share ÷ branded ACOS + remaining share ÷ non-branded ACOS).'})},
-      {kicker:'03 / THE REPORTING TRAP',title:'Are you acting on <em>unfinished data?</em>',sub:'A recent Sponsored Products report looks weaker than a fully settled week from the past. The click happened about 48 hours ago. Should you immediately lower bids based on that comparison?',context:()=>`<div class="card-kicker">LAURENCE RESEARCH / JUL–AUG 2026</div><h3 class="context-heading">What does a 48-hour report miss?</h3><div class="stats"><div class="stat"><div class="stat-title">Attribution window</div><div class="stat-val">7d</div><div class="stat-small">Sponsored Products default</div></div><div class="stat"><div class="stat-title">Report age</div><div class="stat-val">48h</div><div class="stat-small">Unsettled</div></div><div class="stat"><div class="stat-title">Purchases settle</div><div class="stat-val">5–6d</div><div class="stat-small">~99% complete</div></div></div><div class="label-strip">Amazon can attribute orders days after the ad click. Clicks and spend settle faster than sales.</div>`,choices:[['cut','Yes — reduce bids before more money is wasted'],['branded','Move spend to branded searches for quick wins'],['wait','No — align attribution maturity or correct for late orders first']],correct:'wait',reveal:()=>({label:'MEASURED · TWO-ACCOUNT AUDIT',title:'The report is not finished yet.',text:'In Laurence’s two-account audit, reports checked after about 48 hours showed <b>11–14% fewer attributed sales</b> than the final reports. Orders arrive after clicks. Compare reports of the same age, or adjust for the delay, before deciding the ads got worse. This does not explain every drop in performance.',data:[{label:'Sales undercount at ~48h',value:'11–14%',sub:'Measured in two accounts'},{label:'Attributed purchases reach',value:'99%',sub:'At 5–6 days after click'},{label:'Attribution window',value:'7 days',sub:'Sponsored Products default'}],source:SOURCES.reporting,formula:'Attribution is not instantaneous. The audit results describe the measured accounts, not a universal correction factor.'})}
+      {
+        kicker:'01 / PRICE VS. VALUE',
+        title:'Which placement is <em>the better deal?</em>',
+        sub:'You run Sponsored Products ads for an Amazon brand. Some ad placements cost more per click but turn more clicks into orders. Based on the historical data, which placement had the lowest advertising cost per attributed order?',
+        context:()=>`<div class="card-kicker">LAURENCE DATA / SEPT 2026</div><h3 class="context-heading">Same goal. Different economics.</h3><div class="mini-table"><div class="table-row header"><div class="table-label">PLACEMENT</div><div class="table-num">COST / CLICK</div><div class="table-num">ORDERS / 100 CLICKS</div></div>${metrics.map(m=>`<div class="table-row"><div class="table-label">${m.label}</div><div class="table-num">$${m.cpc.toFixed(2)}</div><div class="table-num">${(m.cvr*100).toFixed(1)}</div></div>`).join('')}</div><div class="label-strip">Each rate shows the historical share of clicks credited with an order. The cheapest click is not necessarily the cheapest order.<br><br>US Sponsored Products, non-branded keywords, 90 days. Historical averages, not a controlled placement test.</div>`,
+        choices:[['tos','Top of Search'],['ros','Rest of Search'],['dp','Detail Page']],
+        correct:'tos',
+        reveal:()=>({
+          label:'PUBLISHED DATA · CALCULATED COMPARISON',
+          title:'The most expensive click led to the lowest cost per order.',
+          text:'<b>Top of Search</b> cost $2.79 per click, but 25 in every 100 clicks converted into attributed orders. That works out to <b>$11.16 per order</b>. Detail Page clicks looked cheaper at $2.51, yet their lower conversion rate meant about <b>$24.13 per order</b>. <b>The business lesson:</b> a click’s price means little without what happens after the click. These are historical averages across different traffic—not proof that every brand should shift its budget to Top of Search. Profit also depends on margins and order value.',
+          data:metrics.map(m=>({label:m.label,value:'$'+(m.cpc/m.cvr).toFixed(2),sub:'ad spend per attributed order'})),
+          source:SOURCES.placements,
+          formula:'Cost per attributed order = cost per click (CPC) ÷ conversion rate (CVR). Calculated from published aggregate figures; this is not a profit or causal lift measure.'
+        })
+      },
+      {
+        kicker:'02 / THE DASHBOARD TRAP',
+        title:'Your ACOS is down. <em>Is that a win?</em>',
+        sub:'Imagine your team shows an improvement in account-wide advertising cost of sales (ACOS): down from 47% to 38%. But the only change is moving more ad budget toward people searching for your own brand. What would you do before calling this a growth success?',
+        context:()=>`<div class="card-kicker">ILLUSTRATIVE MODEL / LUCAS’S RESEARCH</div><h3 class="context-heading">An efficiency metric improves</h3><div class="comparison"><div><div class="big-number before">47%</div><div class="stat-small">BEFORE</div></div><div class="arrow" aria-hidden="true">→</div><div><div class="big-number after">38%</div><div class="stat-small">AFTER</div></div></div><div class="understat">ACOS = ad spend ÷ sales credited to ads. Lower generally looks more efficient.</div><div class="label-strip">Published worked example, not an observed before-and-after test. Branded searches are for the brand's own name; non-branded searches reach broader shopping demand.</div>`,
+        choices:[['celebrate','Call it a growth win — the account-wide ACOS improved'],['double','Shift more budget to branded searches to keep lowering ACOS'],['split','Check branded and non-branded performance separately first']],
+        correct:'split',
+        reveal:()=>({
+          label:'A PUBLISHED ILLUSTRATION · NOT OBSERVED LIFT',
+          title:'A prettier dashboard does not prove new demand.',
+          text:`In Lucas’s published scenario, branded spend rises from <b>25.6% to 40%</b> of the budget. Branded ACOS remains <b>21.7%</b>, and non-branded ACOS remains <b>77.2%</b>. The account-wide figure still moves from about <b>${(acosBefore*100).toFixed(1)}% to ${(acosAfter*100).toFixed(1)}%</b>—just because the mix changed. The model does <b>not</b> establish that new customers or incremental sales increased. A brand needs to evaluate its branded and non-branded ads separately before declaring a growth win.`,
+          data:[{label:'Branded budget before',value:'25.6%',sub:'Share of ad spend'},{label:'Branded budget after',value:'40%',sub:'Illustrative new share'},{label:'Blended ACOS',value:'≈38%',sub:'Modelled, not observed'}],
+          source:SOURCES.branded,
+          formula:'Blended ACOS = 1 ÷ (branded spend share ÷ branded ACOS + non-branded share ÷ non-branded ACOS). Values model a budget mix, not actual sales growth.'
+        })
+      },
+      {
+        kicker:'03 / THE TIMING TRAP',
+        title:'Sales look down. <em>Would you cut bids?</em>',
+        sub:'Your latest Amazon Sponsored Products report shows weaker sales than a fully settled earlier period. But the recent clicks happened only about 48 hours ago, and Amazon can credit orders days after a click. What is your best next move?',
+        context:()=>`<div class="card-kicker">LAURENCE AUDIT / 2026</div><h3 class="context-heading">The report is still catching up</h3><div class="stats"><div class="stat"><div class="stat-title">Credit window</div><div class="stat-val">7d</div><div class="stat-small">After an ad click</div></div><div class="stat"><div class="stat-title">Report age</div><div class="stat-val">48h</div><div class="stat-small">Still incomplete</div></div><div class="stat"><div class="stat-title">Most orders settle</div><div class="stat-val">5–6d</div><div class="stat-small">In the cited audit</div></div></div><div class="label-strip">Ad spend shows up early; some orders appear later. An early report is not directly comparable with a finished one.</div>`,
+        choices:[['cut','Lower bids now to stop wasting budget'],['move','Move spend to branded searches until results recover'],['wait','Compare equally mature periods or account for delayed orders first']],
+        correct:'wait',
+        reveal:()=>({
+          label:'PUBLISHED AUDIT · TWO AMAZON ACCOUNTS',
+          title:'The numbers may be late. Your decision should not be.',
+          text:'In Laurence’s two-account audit, reports checked at about 48 hours showed <b>11–14% fewer ad-attributed sales</b> than the final reports. Some shoppers purchase after the click, so Amazon adds those orders later. Before lowering bids, compare periods with the same reporting maturity or account for delayed orders. This does not mean every apparent drop is just reporting lag.',
+          data:[{label:'Reported sales gap at ~48h',value:'11–14%',sub:'Two-account audit'},{label:'Purchases nearly settled',value:'5–6d',sub:'In the cited audit'},{label:'Attribution window',value:'7 days',sub:'Sponsored Products'}],
+          source:SOURCES.reporting,
+          formula:'Attribution takes time. The audit describes two accounts; its percentages are not a universal correction factor.'
+        })
+      }
     ];
     function switchStage(id){document.querySelectorAll('.stage').forEach(e=>e.classList.toggle('active',e.id===id));window.scrollTo({top:0,behavior:'instant'});}
     function optionHtml(item,i){return `<button class="answer" type="button" data-choice="${escaped(item[0])}" aria-pressed="${chosen===item[0]}"><span class="letter">${String.fromCharCode(65+i)}</span><span class="answer-text">${escaped(item[1])}</span></button>`;}
-    function showQuestion(){chosen=null;revealed=false;$('#roundLabel').textContent=`DECISION ${String(round+1).padStart(2,'0')} OF 03`;$('#progressBar').setAttribute('aria-valuenow',String(round+1));$('#progressFill').style.width=`${(round+1)/questions.length*100}%`;const q=questions[round];$('#roundContent').innerHTML=`<div class="game-kicker">${q.kicker}</div><h2 class="game-title">${q.title}</h2><p class="game-sub">${q.sub}</p><div class="decision-layout"><div class="question-card"><div class="card-kicker">CHOOSE ONE ANSWER</div><div class="answer-list" role="group" aria-label="Select your answer">${q.choices.map(optionHtml).join('')}</div><div class="act-row"><span class="hint">Choose one, then check the answer.</span><button type="button" class="button coral" id="revealButton" disabled>Check answer ↗︎</button></div></div><aside class="context-card">${q.context()}</aside></div><div id="revealArea" aria-live="polite"></div>`;document.querySelectorAll('[data-choice]').forEach(btn=>btn.addEventListener('click',()=>{if(revealed)return;chosen=btn.dataset.choice;document.querySelectorAll('[data-choice]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));$('#revealButton').disabled=false;}));$('#revealButton').addEventListener('click',showReveal);}
+    function showQuestion(){chosen=null;revealed=false;$('#roundLabel').textContent=`DECISION ${String(round+1).padStart(2,'0')} OF 03`;$('#progressBar').setAttribute('aria-valuenow',String(round+1));$('#progressFill').style.width=`${(round+1)/questions.length*100}%`;const q=questions[round];$('#roundContent').innerHTML=`<div class="game-kicker">${q.kicker}</div><h2 class="game-title">${q.title}</h2><p class="game-sub">${q.sub}</p><div class="decision-layout"><div class="question-card"><div class="card-kicker">MAKE YOUR CALL</div><div class="answer-list" role="group" aria-label="Select your answer">${q.choices.map(optionHtml).join('')}</div><div class="act-row"><span class="hint">Choose one, then see the reasoning.</span><button type="button" class="button coral" id="revealButton" disabled>Check my call ↗︎</button></div></div><aside class="context-card">${q.context()}</aside></div><div id="revealArea" aria-live="polite"></div>`;document.querySelectorAll('[data-choice]').forEach(btn=>btn.addEventListener('click',()=>{if(revealed)return;chosen=btn.dataset.choice;document.querySelectorAll('[data-choice]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));$('#revealButton').disabled=false;}));$('#revealButton').addEventListener('click',showReveal);}
     function showReveal(){if(chosen===null||revealed)return;revealed=true;const q=questions[round],r=q.reveal();answers[round]=chosen;document.querySelectorAll('[data-choice]').forEach(b=>b.disabled=true);$('#revealButton').disabled=true;$('.act-row').style.display='none';const right=chosen===q.correct;
       document.querySelectorAll('[data-choice]').forEach(btn=>{
         if(btn.dataset.choice===q.correct)btn.classList.add('answer-right');
@@ -295,10 +354,10 @@ main,.footer{position:relative;z-index:1}
       });
       const correctText=q.choices.find(c=>c[0]===q.correct)[1];
       $('#revealArea').innerHTML=`<div class="reveal" id="revealPanel"><div class="verdict ${right?'correct':'incorrect'}" role="status"><div class="verdict-icon" aria-hidden="true">${right?'✓':'×'}</div><div><div class="verdict-title">${right?'CORRECT':'INCORRECT'}</div><div class="verdict-sub">${right?'You spotted the important detail.':'The better answer: '+escaped(correctText)}</div></div></div><div class="reveal-label">${r.label}</div><h3 class="reveal-heading">${r.title}</h3><div class="why-title">Why?</div><div class="reveal-text">${r.text}</div><div class="reveal-grid">${r.data.map(d=>`<div class="reveal-data"><div class="label">${escaped(d.label)}</div><div class="value">${escaped(d.value)}</div><div class="sub">${escaped(d.sub)}</div></div>`).join('')}</div><p class="reveal-text" style="font-size:12px;margin:0"><b>Method:</b> ${r.formula}</p>${source(r.source,'Check the original research')}<div class="reveal-bottom"><button class="button" type="button" id="nextButton">${round===2?'See your decision report':'Next decision'} <span class="button-arrow" aria-hidden="true">↗︎</span></button></div></div>`;$('#nextButton').addEventListener('click',()=>{if(round===questions.length-1){showResults()}else{round++;showQuestion();window.scrollTo({top:0,behavior:'smooth'});}});$('#revealPanel').scrollIntoView({behavior:'smooth',block:'nearest'});}
-    function showResults(){switchStage('finished');const score=answers.filter((a,i)=>a===questions[i].correct).length;$('#finalScore').textContent=score+'/3';const variants={0:['Curiosity beats assumptions.','You’ve seen why a single dashboard number is rarely enough. Strong decisions start with asking for the missing evidence.'],1:['One good instinct. Two useful lessons.','You spotted one of the hidden traps. Now you know which questions to ask before changing spend.'],2:['Almost there.','You caught most of the traps. The remaining one shows why good advertising work requires context, not just arithmetic.'],3:['You challenged every shortcut.','You asked for conversion data, questioned blended ACOS, and noticed attribution lag. That’s the mindset behind better decisions.']};$('#scoreTitle').textContent=variants[score][0];$('#scoreText').textContent=variants[score][1];}
+    function showResults(){switchStage('finished');const score=answers.filter((a,i)=>a===questions[i].correct).length;$('#finalScore').textContent=score+'/3';const variants={0:['Three traps worth knowing.','Good decisions require more than a cheap click, an attractive dashboard, or an early report.'],1:['One smart call. Two useful lessons.','You spotted one of the traps. You now know what else to check before moving spend.'],2:['Two decisions right. One more insight.','You caught most of the traps. The remaining lesson is why strong operators question the headline metric.'],3:['You looked beyond the obvious.','You priced orders rather than clicks, questioned blended ACOS, and waited for mature data. That is disciplined Amazon ad decision-making.']};$('#scoreTitle').textContent=variants[score][0];$('#scoreText').textContent=variants[score][1];}
     function start(){round=0;chosen=null;answers=[];revealed=false;$('#glossary').open=false;switchStage('game');showQuestion();}
     $('#startButton').addEventListener('click',start);$('#restartButton').addEventListener('click',start);$('#brandHome').addEventListener('click',e=>{e.preventDefault();switchStage('landing');});
-    $('#shareButton').addEventListener('click',async()=>{const score=answers.filter((a,i)=>a===questions[i].correct).length;let message=`I tried The Next-Dollar Game: ${score}/3 decisions. Three questions about Amazon advertising, based on Laurence research.`;if(location.protocol==='https:'||location.protocol==='http:'){message+=' '+location.href;}else{message+=' Sources: https://www.laurence.com/docs';}try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(message)}else{const field=document.createElement('textarea');field.value=message;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.focus();field.select();if(!document.execCommand('copy'))throw new Error('Clipboard unavailable');field.remove()}$('#shareStatus').textContent='Result copied. Paste it wherever you like.';}catch(e){$('#shareStatus').textContent='Copy unavailable in this browser. You can share the page URL after publishing it.';}});
+    $('#shareButton').addEventListener('click',async()=>{const score=answers.filter((a,i)=>a===questions[i].correct).length;let message=`I tried The Next-Dollar Game: ${score}/3 decisions. Three Amazon ad budget calls: spend, measurement, and timing. Based on Laurence research.`;if(location.protocol==='https:'||location.protocol==='http:'){message+=' '+location.href;}else{message+=' Sources: https://www.laurence.com/docs';}try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(message)}else{const field=document.createElement('textarea');field.value=message;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.focus();field.select();if(!document.execCommand('copy'))throw new Error('Clipboard unavailable');field.remove()}$('#shareStatus').textContent='Result copied. Paste it wherever you like.';}catch(e){$('#shareStatus').textContent='Copy unavailable in this browser. You can share the page URL after publishing it.';}});
 
     // The 5-tone diamond field always fills the viewport, including when zoom or size changes.
     // Uses simple SVG polygons; no network requests or animation dependencies.
