@@ -76,3 +76,6 @@ Té **HTML, CSS i JavaScript en un sol `index.html`**; no necessites instal·lar
 - [ ] Fer el recorregut fins al resultat final i provar `Play again`.
 - [ ] Provar la miniatura de LinkedIn amb l'URL absolut.
 - [ ] Validar amb Lucas/Matthew abans d'identificar-lo com a producte oficial o captar contactes.
+
+
+Version 4 — content update
