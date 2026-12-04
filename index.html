@@ -233,6 +233,8 @@ main,.footer{position:relative;z-index:1}
 }
 
     /* V5 — clearer decision cards, richer reveal, same Laurence-inspired visual language. */
+    .table-sublabel{display:block;font-size:10px;color:var(--muted);font-weight:400;line-height:1.4;margin-top:3px}
+    .v51-daypart-table .table-row{grid-template-columns:minmax(0,1.2fr) minmax(0,.95fr) minmax(0,1fr)}
     .answer-copy{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
     .answer-caption{font-size:11px;line-height:1.4;color:var(--muted);font-weight:450}
     .answer[aria-pressed="true"] .answer-caption{color:#885e50}
@@ -288,13 +290,13 @@ main,.footer{position:relative;z-index:1}
         </div><div class="hero-visual" aria-hidden="true">
           <div class="visual-card"><div class="visual-head"><span><span class="orange-dot"></span>WHAT THE DATA SAYS</span><span>SPONSORED PRODUCTS</span></div>
             <div class="visual-big">Better metrics.<br><strong>Better business?</strong></div>
-            <div class="visual-mini">25-brand benchmark · non-branded conversion rate</div>
+            <div class="visual-mini">Three decision lenses · no single metric tells the whole story</div>
             <div class="visual-bars">
-              <div class="visual-row"><span>TOP OF SEARCH</span><div class="visual-bar"><span class="coralbar" style="width:91%"></span></div><span>15.2%</span></div>
-              <div class="visual-row"><span>REST OF SEARCH</span><div class="visual-bar"><span style="width:60%"></span></div><span>10.0%</span></div>
-              <div class="visual-row"><span>PRODUCT PAGES</span><div class="visual-bar"><span style="width:44%"></span></div><span>7.3%</span></div>
+              <div class="visual-row"><span>CLICK COST</span><div class="visual-bar"><span class="coralbar" style="width:72%"></span></div><span>?</span></div>
+              <div class="visual-row"><span>NEW REVENUE</span><div class="visual-bar"><span style="width:63%"></span></div><span>?</span></div>
+              <div class="visual-row"><span>PROFIT KEPT</span><div class="visual-bar"><span style="width:86%"></span></div><span>?</span></div>
             </div>
-            <div class="visual-bottom"><span>Three tempting numbers. One better decision.</span><span class="arrow-circle">↗︎</span></div>
+            <div class="visual-bottom"><span>Three numbers to question. Three decisions to make.</span><span class="arrow-circle">↗︎</span></div>
           </div>
         </div></div>
 
@@ -313,13 +315,13 @@ main,.footer{position:relative;z-index:1}
     <section class="stage" id="finished" aria-label="Your game results"><div class="wrap"><div class="finish">
       <div class="eyebrow">Your decision report</div><div class="finish-mark" aria-hidden="true">↗︎</div>
       <h2 class="finish-title">A great metric isn’t always <em>a great decision.</em></h2>
-      <p class="finish-body">You worked through three decisions that separate attractive metrics from stronger business outcomes: placement economics, incremental sales, and profit after advertising.</p>
+      <p class="finish-body">You worked through three decisions that separate attractive metrics from stronger business outcomes: the right time to buy clicks, truly incremental sales, and contribution after advertising.</p>
       <div class="scoreboard"><div><div class="score" id="finalScore">—/3</div><div class="strip-label">Decisions</div></div><div><b id="scoreTitle">Your decision instincts</b><p id="scoreText">You completed the game.</p></div></div>
       <div class="eyebrow">Three takeaways</div>
-      <div class="takeaways"><div class="takeaway"><span>01</span><div><b>The best conversion rate is not necessarily the lowest cost per order.</b><p>Across 25 brands, the placement with the highest conversion rate did not have the lowest median cost per attributed order. Your own brand may differ.</p></div></div><div class="takeaway"><span>02</span><div><b>Low ACOS does not automatically mean cheap incremental growth.</b><p>Attributed sales and truly additional sales are not the same. Incrementality assumptions can reverse which channel looks efficient.</p></div></div><div class="takeaway"><span>03</span><div><b>Higher ROAS can leave fewer dollars in the business.</b><p>What pays the bills is contribution after product costs, Amazon fees, and ad spend—not ROAS or total revenue on their own.</p></div></div></div>
+      <div class="takeaways"><div class="takeaway"><span>01</span><div><b>Cheap clicks can become expensive orders.</b><p>In a 15-brand time-of-day benchmark, evening clicks cost less but converted less often. Morning produced the lowest median cost per attributed order.</p></div></div><div class="takeaway"><span>02</span><div><b>Low ACOS does not automatically mean cheap incremental growth.</b><p>Attributed sales and truly additional sales are not the same. Incrementality assumptions can reverse which channel looks efficient.</p></div></div><div class="takeaway"><span>03</span><div><b>Higher ROAS can leave fewer dollars in the business.</b><p>What pays the bills is contribution after product costs, Amazon fees, and ad spend—not ROAS or total revenue on their own.</p></div></div></div>
       <div class="finish-actions"><button class="button" type="button" id="shareButton">Copy your result <span class="button-arrow">↗︎</span></button><button class="button ghost" type="button" id="restartButton">Play again ↺</button><a class="button ghost" href="https://www.laurence.com/methodology" target="_blank" rel="noopener noreferrer">Explore Laurence's approach ↗︎</a></div>
       <div class="toast" id="shareStatus" aria-live="polite"></div>
-      <div class="credit-card"><b>Sources and methodology.</b> Each decision links to its original Laurence source. Round 1 uses medians across 25 brands, not a controlled test or a guarantee for a particular store. Round 2 uses explicitly hypothetical incrementality assumptions; round 3 reproduces a published hypothetical budget comparison. <a href="https://www.laurence.com/guides/amazon-ppc-placements" target="_blank" rel="noopener noreferrer">Placement study ↗︎</a> · <a href="https://www.laurence.com/blog/branded-vs-non-branded-amazon-ads" target="_blank" rel="noopener noreferrer">Branded research ↗︎</a> · <a href="https://www.laurence.com/guides/cm3-ecommerce" target="_blank" rel="noopener noreferrer">Profit guide ↗︎</a></div>
+      <div class="credit-card"><b>Sources and methodology.</b> Each decision links to its original Laurence source. Round 1 uses time-of-day medians across 15 brands, not a controlled test or a guarantee for a particular store. Round 2 uses explicitly hypothetical incrementality assumptions; round 3 reproduces a published hypothetical budget comparison. <a href="https://www.laurence.com/guides/amazon-ppc-budget" target="_blank" rel="noopener noreferrer">Time-of-day study ↗︎</a> · <a href="https://www.laurence.com/blog/branded-vs-non-branded-amazon-ads" target="_blank" rel="noopener noreferrer">Branded research ↗︎</a> · <a href="https://www.laurence.com/guides/cm3-ecommerce" target="_blank" rel="noopener noreferrer">Profit guide ↗︎</a></div>
     </div></div></section>
   </main>
   <footer class="footer"><div class="wrap footer-grid"><div class="footer-brand">the next-dollar game<span style="color:var(--accent)">.</span></div><div class="foot-note"><strong class="footer-credit">Built by Joan Garros · December 2026</strong><br><em>An independent project based on <a href="https://www.laurence.com/docs" target="_blank" rel="noopener noreferrer">Laurence's published research ↗︎</a>.</em></div></div></footer>
@@ -327,14 +329,17 @@ main,.footer{position:relative;z-index:1}
   (()=>{'use strict';
     // Every round has a declared objective. The benchmarks and assumptions are never mixed up.
     const SOURCES={
-      placements:'https://www.laurence.com/guides/amazon-ppc-placements',
+      daypart:'https://www.laurence.com/guides/amazon-ppc-budget',
       branded:'https://www.laurence.com/blog/branded-vs-non-branded-amazon-ads',
       profit:'https://www.laurence.com/guides/cm3-ecommerce'
     };
-    const metrics=[
-      {id:'tos',label:'Top of Search',cpc:2.27,cvr:0.152,clickShare:34.6,medianCpo:16.81},
-      {id:'ros',label:'Rest of Search',cpc:1.47,cvr:0.100,clickShare:34.8,medianCpo:14.68},
-      {id:'pp',label:'Product Pages',cpc:1.58,cvr:0.073,clickShare:25.9,medianCpo:22.76}
+    // Independent medians across 15 US Amazon stores, Aug 6–Nov 3, 2026.
+    // 1.00 means each store's all-day average; the published CPO medians are
+    // not always exactly (median CPC)/(median CVR).
+    const dayparts=[
+      {id:'morning',label:'Morning',hours:'6 AM–noon',cpc:1.04,cvr:1.15,orderShare:33.2,cpo:0.90},
+      {id:'afternoon',label:'Afternoon',hours:'Noon–6 PM',cpc:0.99,cvr:1.04,orderShare:33.7,cpo:0.96},
+      {id:'evening',label:'Evening',hours:'6 PM–midnight',cpc:0.91,cvr:0.80,orderShare:20.7,cpo:1.13}
     ];
     const profitPlans=[
       {id:'lean',label:'Lean',spend:2000,adSales:10000,organic:20000,roas:5.00},
@@ -348,54 +353,54 @@ main,.footer{position:relative;z-index:1}
     const source=(href,caption='Explore the original analysis')=>`<div class="source-break"><a class="source-link" href="${href}" target="_blank" rel="noopener noreferrer">↗︎ ${caption} · Laurence</a></div>`;
     const questions=[
       {
-        kicker:'01 / PLACEMENT ECONOMICS',
-        title:'Which placement is <em>actually cheaper?</em>',
-        sub:'You manage Sponsored Products for an Amazon brand. Your team is reviewing placement benchmarks from 25 US brands. To shortlist a test, you estimate advertising cost per attributed order using click price and conversion rate. Which placement gives the lowest rough estimate from these figures?',
-        context:()=>`<div class="card-kicker">PUBLISHED STUDY / 25 US BRANDS</div><h3 class="context-heading">The placement benchmarks</h3><div class="mini-table"><div class="table-row header"><div class="table-label">PLACEMENT</div><div class="table-num">COST / CLICK</div><div class="table-num">CONVERSION</div></div>${metrics.map(m=>`<div class="table-row"><div class="table-label">${m.label}</div><div class="table-num">$${m.cpc.toFixed(2)}</div><div class="table-num">${(m.cvr*100).toFixed(1)}%</div></div>`).join('')}</div><div class="label-strip">Share of clicks: Top 34.6% · Rest 34.8% · Product Pages 25.9%.<br><br>US Sponsored Products, non-branded traffic, 90 days ending Nov 11, 2026. Figures are median values across stores.</div>`,
-        choices:[['tos','Top of Search','Highest conversion rate'],['ros','Rest of Search','Lowest cost per click'],['pp','Product Pages','Lower click price than top search']],
-        correct:'ros',
+        kicker:'01 / THE CHEAP CLICK TRAP',
+        title:'When is a click <em>actually worth more?</em>',
+        sub:'You manage Sponsored Products for an Amazon brand. Your team wants to identify a six-hour window to test more carefully. Across 15 US brands, the cheapest clicks and the highest-converting clicks happened at different times. Based on the published benchmark, which window had the lowest advertising cost per attributed order?',
+        context:()=>`<div class="card-kicker">PUBLISHED STUDY / 15 US BRANDS</div><h3 class="context-heading">One day. Three price signals.</h3><div class="mini-table v51-daypart-table"><div class="table-row header"><div class="table-label">PACIFIC TIME</div><div class="table-num">CLICK PRICE</div><div class="table-num">CONVERSION</div></div>${dayparts.map(m=>`<div class="table-row"><div class="table-label">${m.label}<small class="table-sublabel">${m.hours}</small></div><div class="table-num">${m.cpc.toFixed(2)}×</div><div class="table-num">${m.cvr.toFixed(2)}×</div></div>`).join('')}</div><div class="label-strip">Compared with each store's daily average (1.00×). Share of attributed orders: morning 33.2%, afternoon 33.7%, evening 20.7%.<br><br>Sponsored Products across 15 US stores, Aug 6–Nov 3, 2026; branded and non-branded combined. These are store-level medians, not a controlled experiment.</div>`,
+        choices:[['evening','Evening · 6 PM–midnight','Lowest click price'],['afternoon','Afternoon · noon–6 PM','Largest share of orders'],['morning','Morning · 6 AM–noon','Highest conversion rate']],
+        correct:'morning',
         reveal:()=>({
-          label:'25-BRAND BENCHMARK · MEDIANS',
-          title:'The conversion leader did not win on cost per order.',
-          text:'<b>Rest of Search</b> recorded the lowest published median advertising cost per attributed order: <b>$14.68</b>, versus <b>$16.81</b> at Top of Search and <b>$22.76</b> on Product Pages. Top converted more clicks, but its higher click price reduced that advantage. <b>The catch:</b> these are separately calculated median metrics across brands. Dividing the median CPC by the median conversion rate does not exactly reproduce the published median cost per order. Top of Search still won on orders per dollar in 16 of the 25 individual stores—your own placement economics matter.',
-          data:metrics.map(m=>({label:m.label,value:'$'+m.medianCpo.toFixed(2),sub:'published median / attributed order'})),
-          turn:'The highest conversion rate is not the lowest median cost per order.',
-          source:SOURCES.placements,
-          formula:'Each store’s cost per order = ad spend ÷ attributed orders. Laurence reports the median of those store-level ratios. These observational benchmarks are not a causal placement experiment.'
+          label:'PUBLISHED TIME-OF-DAY BENCHMARK · 15 STORES',
+          title:'Cheap evening traffic cost more per order.',
+          text:'<b>Morning</b> had the lowest median cost per attributed order: <b>0.90×</b> the store’s all-day average. <b>Afternoon</b> was 0.96× and <b>evening</b> was 1.13×. Evening clicks looked attractive at <b>0.91×</b> the usual click price, but converted at only <b>0.80×</b> the daily rate. Morning clicks cost slightly more (1.04×), yet their stronger conversion (1.15×) outweighed the premium. These are historical associations, not proof that shifting bids to morning will improve every brand’s results.',
+          data:dayparts.map(m=>({label:m.label+' · cost/order',value:m.cpo.toFixed(2)+'×',sub:'vs store daily average'})),
+          turn:'A 9% discount on clicks can still mean a 13% premium on orders.',
+          source:SOURCES.daypart,
+          formula:'Within a store, cost per attributed order = advertising spend ÷ attributed orders. Laurence summarizes each store’s time-of-day ratio relative to its daily average; median ratios should not be treated as a causal experiment.'
         })
       },
       {
         kicker:'02 / ACQUISITION ECONOMICS',
         title:'Which budget buys <em>more new revenue?</em>',
-        sub:'Your brand wants to generate genuinely additional revenue from Amazon search ads. Under the hypothetical assumptions shown, you can place the next tranche into branded, non-branded, or both. Which allocation buys the most incremental sales per ad dollar?',
-        context:()=>`<div class="card-kicker">WHAT-IF MODEL / NOT MEASURED LIFT</div><h3 class="context-heading">Comparing branded and non-branded</h3><div class="mini-table"><div class="table-row header"><div class="table-label">SEARCH TYPE</div><div class="table-num">ACOS</div><div class="table-num">ASSUMED INCREMENTAL</div></div><div class="table-row"><div class="table-label">Branded</div><div class="table-num">21.7%</div><div class="table-num">20%</div></div><div class="table-row"><div class="table-label">Non-branded</div><div class="table-num">77.2%</div><div class="table-num">100%</div></div></div><div class="label-strip">Branded = a search for your brand. ACOS = ad spend divided by sales attributed to ads. “Incremental” means the share of attributed sales assumed not to happen without ads.<br><br><b>This is a what-if exercise.</b> The 20% and 100% incremental shares are assumptions, not measured Amazon outcomes.</div>`,
-        choices:[['branded','All branded','Protect the most efficient reported ACOS'],['nonbranded','All non-branded','Pay more per credited sale to reach broader demand'],['split','50 / 50 split','Balance strong reported efficiency with acquisition']],
+        sub:'You manage Amazon search ads for a brand focused on winning genuinely additional sales. Your team has modeled what would happen if different shares of branded and non-branded ad-attributed sales were incremental. Under the assumptions shown, where would the next $10,000 generate the most modeled new revenue?',
+        context:()=>`<div class="card-kicker">WHAT-IF MODEL / NOT MEASURED LIFT</div><h3 class="context-heading">Credited sales vs new sales</h3><div class="mini-table"><div class="table-row header"><div class="table-label">SEARCH TYPE</div><div class="table-num">ACOS</div><div class="table-num">ASSUMED NEW</div></div><div class="table-row"><div class="table-label">Branded</div><div class="table-num">21.7%</div><div class="table-num">20%</div></div><div class="table-row"><div class="table-label">Non-branded</div><div class="table-num">77.2%</div><div class="table-num">100%</div></div></div><div class="label-strip">Branded = shoppers searching your brand. ACOS = advertising spend ÷ sales credited to ads. “Assumed new” means the share of attributed sales modeled as genuinely incremental.<br><br><b>Important:</b> 20% and 100% are hypothetical inputs, not measured incremental lift; modeled returns are assumed constant for the extra spend.</div>`,
+        choices:[['branded','Plan A · 100% branded','$10,000 to branded'],['split','Plan B · 50% / 50%','$5,000 to each'],['nonbranded','Plan C · 100% non-branded','$10,000 to non-branded']],
         correct:'nonbranded',
         reveal:()=>({
           label:'ILLUSTRATIVE MODEL · ASSUMPTIONS DECLARED',
-          title:'The expensive-looking channel wins this model.',
-          text:'A branded ACOS of <b>21.7%</b> looks far better than non-branded at <b>77.2%</b>. But if just <b>20%</b> of branded-attributed revenue is genuinely additional, its modeled cost per extra dollar of sales is <b>108.5%</b> (21.7% ÷ 20%). At the assumed 100% incrementality of non-branded, that cost is <b>77.2%</b>. A 50/50 mix falls between those results. <b>Important:</b> this is not a claim that branded is always worse. Real incrementality was not measured here; changing the assumptions can change the winner.',
-          data:[{label:'Branded modeled cost',value:'108.5%',sub:'per incremental sales dollar'},{label:'Non-branded modeled cost',value:'77.2%',sub:'per incremental sales dollar'},{label:'Branded break-even',value:'~28%',sub:'incrementality threshold'}],
-          turn:'The lowest reported ACOS can be the highest cost per genuinely new sales dollar.',
+          title:'Lower ACOS did not mean cheaper new sales.',
+          text:'With <b>$10,000</b> invested, the <b>branded</b> scenario yields about <b>$46,083</b> in credited sales but only <b>$9,217</b> in modeled new sales (20% incremental). The <b>non-branded</b> scenario yields about <b>$12,953</b> in credited sales and all $12,953 are modeled as new. A 50/50 split generates about <b>$11,085</b> of modeled new sales, between the two extremes. <b>This is not measured lift.</b> We have to know—or test—the true incremental share before claiming which segment performs best in practice.',
+          data:[{label:'100% branded · new',value:'$9,217',sub:'model per $10k spent'},{label:'50 / 50 · new',value:'$11,085',sub:'model per $10k spent'},{label:'100% non-branded · new',value:'$12,953',sub:'model per $10k spent'}],
+          turn:'The segment with the best reported ACOS can deliver less genuinely new revenue per dollar.',
           source:SOURCES.branded,
-          formula:'Modeled cost per incremental sales dollar = ACOS ÷ assumed incremental share. Laurence publishes the 21.7% and 77.2% medians and a ~28% break-even threshold, not the assumed incremental shares in this scenario.'
+          formula:'Modeled new sales = allocated ad spend ÷ observed median ACOS × assumed incremental share. Values are rounded; the 20% and 100% shares are hypothetical and not independently measured.'
         })
       },
       {
         kicker:'03 / PROFITABILITY',
-        title:'Three ad budgets. <em>Which makes more money?</em>',
-        sub:'Finance has three monthly advertising plans for the same Amazon product line. After product costs and Amazon fees, the business keeps 30% of sales before advertising. The CEO wants the plan that leaves the most dollars after ad spend. Which do you recommend?',
-        context:()=>`<div class="card-kicker">PUBLISHED HYPOTHETICAL EXAMPLE</div><h3 class="context-heading">Three monthly plans</h3><div class="mini-table v5-profit-table"><div class="table-row header"><div class="table-label">PLAN</div><div class="table-num">AD SPEND</div><div class="table-num">TOTAL SALES</div></div>${profitPlans.map(p=>`<div class="table-row"><div class="table-label">${p.label}</div><div class="table-num">${money(p.spend)}</div><div class="table-num">${money(p.adSales+p.organic)}</div></div>`).join('')}</div><div class="v5-roas"><div><span>Lean ROAS</span><b>5.00×</b></div><div><span>Middle ROAS</span><b>4.20×</b></div><div><span>Heavy ROAS</span><b>3.00×</b></div></div><div class="label-strip">ROAS = ad-attributed sales ÷ ad spend, not total sales ÷ ad spend. Total sales include organic revenue. Pre-ad contribution margin: <b>30%</b>. This is a hypothetical example published by Laurence.</div>`,
-        choices:[['lean','Lean','Highest ROAS · lowest ad spend'],['middle','Middle','Moderate spend · strong total sales'],['heavy','Heavy','Highest total revenue']],
+        title:'Three budgets. <em>Which leaves more money?</em>',
+        sub:'The CEO shows you three monthly ad plans for the same product line. The business keeps 30% of total sales after product costs and Amazon fees, before ads. Which plan leaves the highest dollar contribution after advertising—not the highest revenue or ROAS?',
+        context:()=>`<div class="card-kicker">PUBLISHED HYPOTHETICAL EXAMPLE</div><h3 class="context-heading">Three proposed monthly plans</h3><div class="mini-table v5-profit-table"><div class="table-row header"><div class="table-label">PLAN</div><div class="table-num">AD SPEND</div><div class="table-num">TOTAL SALES</div></div>${[profitPlans[2],profitPlans[0],profitPlans[1]].map((p,i)=>`<div class="table-row"><div class="table-label">Plan ${String.fromCharCode(65+i)}</div><div class="table-num">${money(p.spend)}</div><div class="table-num">${money(p.adSales+p.organic)}</div></div>`).join('')}</div><div class="v5-roas"><div><span>Plan A · ROAS</span><b>3.00×</b></div><div><span>Plan B · ROAS</span><b>5.00×</b></div><div><span>Plan C · ROAS</span><b>4.20×</b></div></div><div class="label-strip">ROAS = sales credited to ads ÷ ad spend, not total sales ÷ ad spend. Total sales also include organic revenue. The <b>30% margin</b> is before ads; fixed costs are excluded.<br><br>Laurence’s published worked example, relabeled A/B/C for the challenge.</div>`,
+        choices:[['heavy','Plan A','$10,000 monthly ad spend'],['lean','Plan B','$2,000 monthly ad spend'],['middle','Plan C','$5,000 monthly ad spend']],
         correct:'middle',
         reveal:()=>({
           label:'PUBLISHED WORKED EXAMPLE · HYPOTHETICAL',
-          title:'Middle wins what the business actually keeps.',
-          text:'The <b>Lean</b> plan looks best on ROAS (5.00×) and uses the least spend. <b>Heavy</b> generates the most revenue ($52,000). But the winner on contribution after advertising is <b>Middle</b>: $42,000 in total sales × 30% margin − $5,000 in ads = <b>$7,600</b>. Lean leaves $7,000 and Heavy just $5,600. This contribution figure is called <b>CM3 dollars</b>—it is <b>not</b> net profit, because fixed costs are still excluded.',
-          data:profitPlans.map(p=>({label:p.label,value:money((p.adSales+p.organic)*0.30-p.spend),sub:'contribution after ad spend'})),
-          turn:'The strongest ROAS and the biggest revenue both lose to the plan with the most dollars left.',
+          title:'The most money comes from Plan C.',
+          text:'<b>Plan B</b> has the strongest ROAS (5.00×), while <b>Plan A</b> generates the most sales ($52,000). But <b>Plan C</b> leaves the most dollars after advertising: <b>$42,000 × 30% − $5,000 = $7,600</b>. Plan B leaves $7,000 and Plan A $5,600. These are <b>CM3 dollars</b>—contribution after ads, not net profit. The figures are a hypothetical example published by Laurence, not results from a real account.',
+          data:[{label:'Plan A · contribution',value:'$5,600',sub:'after ad spend'},{label:'Plan B · contribution',value:'$7,000',sub:'after ad spend'},{label:'Plan C · contribution',value:'$7,600',sub:'after ad spend'}],
+          turn:'Best ROAS and most revenue both lose when the real objective is dollars left in the business.',
           source:SOURCES.profit,
-          formula:'CM3 dollars = total revenue (ad-attributed + organic) × 30% contribution margin before ads − total ad spend. Figures reproduce Laurence’s published hypothetical three-plan example.'
+          formula:'CM3 dollars = total sales (including organic) × 30% margin before ads − total ad spend. Plan A = Laurence Heavy; B = Lean; C = Middle.'
         })
       }
     ];
@@ -417,14 +422,14 @@ main,.footer{position:relative;z-index:1}
         0:['A useful wake-up call.','The tempting metric won all three times. You now know why those shortcuts can be costly.'],
         1:['One sharp call. Two surprises.','You challenged one of the three traps. The bigger lesson is how different numbers tell different stories.'],
         2:['Two strong calls. One blind spot.','You read most of the economics correctly. The missed one is exactly where experienced operators can be fooled.'],
-        3:['You saw past the headline.','You separated conversion from order cost, attributed sales from incremental growth, and ROAS from actual contribution.']
+        3:['You saw past the headline.','You saw through cheap-click pricing, separated attributed sales from incremental growth, and valued contribution over headline ROAS.']
       };
       $('#scoreTitle').textContent=variants[score][0];
       $('#scoreText').textContent=variants[score][1];
     }
     function start(){round=0;chosen=null;answers=[];revealed=false;$('#glossary').open=false;switchStage('game');showQuestion();}
     $('#startButton').addEventListener('click',start);$('#restartButton').addEventListener('click',start);$('#brandHome').addEventListener('click',e=>{e.preventDefault();switchStage('landing');});
-    $('#shareButton').addEventListener('click',async()=>{const score=answers.filter((a,i)=>a===questions[i].correct).length;let message=`I tried The Next-Dollar Game: ${score}/3 decisions. Three Amazon ad budget calls: placement, incrementality, and profit. Based on Laurence research.`;if(location.protocol==='https:'||location.protocol==='http:'){message+=' '+location.href;}else{message+=' Sources: https://www.laurence.com/docs';}try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(message)}else{const field=document.createElement('textarea');field.value=message;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.focus();field.select();if(!document.execCommand('copy'))throw new Error('Clipboard unavailable');field.remove()}$('#shareStatus').textContent='Result copied. Paste it wherever you like.';}catch(e){$('#shareStatus').textContent='Copy unavailable in this browser. You can share the page URL after publishing it.';}});
+    $('#shareButton').addEventListener('click',async()=>{const score=answers.filter((a,i)=>a===questions[i].correct).length;let message=`I tried The Next-Dollar Game: ${score}/3 decisions. Three Amazon ad budget calls: time of day, incremental sales, and profit. Based on Laurence research.`;if(location.protocol==='https:'||location.protocol==='http:'){message+=' '+location.href;}else{message+=' Sources: https://www.laurence.com/docs';}try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(message)}else{const field=document.createElement('textarea');field.value=message;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.focus();field.select();if(!document.execCommand('copy'))throw new Error('Clipboard unavailable');field.remove()}$('#shareStatus').textContent='Result copied. Paste it wherever you like.';}catch(e){$('#shareStatus').textContent='Copy unavailable in this browser. You can share the page URL after publishing it.';}});
 
     // The 5-tone diamond field always fills the viewport, including when zoom or size changes.
     // Uses simple SVG polygons; no network requests or animation dependencies.
@@ -463,7 +468,7 @@ main,.footer{position:relative;z-index:1}
     window.addEventListener('resize',()=>{window.clearTimeout(diamondsResize);diamondsResize=window.setTimeout(buildDiamondField,120)});
 
     // Lightweight consistency checks for source-derived figures and worked examples.
-    console.assert(metrics[1].cpc/metrics[1].cvr < metrics[0].cpc/metrics[0].cvr,'Placement estimate ordering');
+    console.assert(dayparts[0].cpc/dayparts[0].cvr < dayparts[1].cpc/dayparts[1].cvr && dayparts[1].cpc/dayparts[1].cvr < dayparts[2].cpc/dayparts[2].cvr,'Time-of-day cost per order ordering');
     console.assert(Math.abs(modelIncrementality.brandedAcos/modelIncrementality.branded-1.085)<1e-9,'Branded what-if calculation');
     console.assert(Math.abs(modelIncrementality.nonbrandedAcos/modelIncrementality.nonbranded-0.772)<1e-9,'Non-branded what-if calculation');
     console.assert(profitPlans.map(p=>(p.adSales+p.organic)*.30-p.spend).join(',')==='7000,7600,5600','CM3 example calculation');
